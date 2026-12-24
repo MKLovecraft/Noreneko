@@ -1,0 +1,10 @@
+Noreneko © 2026 MKLovecraft. Todos los derechos reservados / All rights reserved.
+No tiene relación con Valve ni con Steam / Not affiliated with Valve or Steam.
+
+Incluye estos programas, cada uno con su licencia / Includes these programs, each under its own license:
+
+FFmpeg (@ffmpeg/core 0.12.10)    GPL v2 o posterior / or later    https://ffmpeg.org
+  Va sin cambios, dentro de Noreneko.html y Noreneko.exe / Included unmodified.
+  Código fuente y cómo se arma / source and build scripts: https://github.com/ffmpegwasm/ffmpeg.wasm
+  Texto de la licencia / license text: https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt
+M PLUS Rounded 1c                SIL Open Font License 1.1        https://openfontlicense.org
